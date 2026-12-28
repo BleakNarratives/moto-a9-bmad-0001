@@ -1,0 +1,53 @@
+# B-MAD Sprint Status: Local Codebase Workbench V1
+project: "Local Codebase Workbench V1"
+status: "In Progress"
+current_sprint: 1
+
+sprints:
+  - sprint: 1
+    name: "Core Scanner & SQLite"
+    goal: "Implement read-only multi-root traversal, SHA-256 hashing, mtime tracking, git root grouping in SQLite, and atomic JSONL projection."
+    invariants: ["AD-1", "AD-2", "AD-3", "AD-4"]
+    stories:
+      - id: "US-1.1"
+        title: "Read-only multi-root traversal without symlink following"
+        status: "Completed"
+      - id: "US-1.2"
+        title: "SHA-256, mtime, nearest .git grouping in state.db"
+        status: "Completed"
+      - id: "US-1.3"
+        title: "Atomic JSONL projection"
+        status: "Completed"
+      - id: "US-1.4"
+        title: "Explicit root coverage states (complete, partial, unavailable, failed)"
+        status: "Completed"
+
+  - sprint: 2
+    name: "Write Gate & Provenance"
+    goal: "Implement pre-mutation applying event, fail-closed SHA-256 + mtime conflict check, and same-dir temp file + os.replace with post-write verification."
+    invariants: ["AD-5", "AD-6"]
+    stories:
+      - id: "US-2.1"
+        title: "Pre-mutation applying event logging"
+        status: "Completed"
+      - id: "US-2.2"
+        title: "Fail-closed SHA-256 + mtime conflict check"
+        status: "Completed"
+      - id: "US-2.3"
+        title: "Same-dir temp file + os.replace and post-write verification"
+        status: "Completed"
+
+  - sprint: 3
+    name: "CLI, Loopback Browser & Benchmark"
+    goal: "Implement stdlib terminal CLI, read-only 127.0.0.1 HTTP server browser view, and stdlib benchmark command."
+    invariants: ["AD-7", "AD-8", "AD-9"]
+    stories:
+      - id: "US-3.1"
+        title: "Stdlib terminal CLI interface"
+        status: "Completed"
+      - id: "US-3.2"
+        title: "Read-only 127.0.0.1 browser view"
+        status: "Completed"
+      - id: "US-3.3"
+        title: "Stdlib benchmark command (perf_counter_ns + ru_maxrss)"
+        status: "Completed"

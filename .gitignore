@@ -1,0 +1,7 @@
+core/__pycache__/
+*.pyc
+event_log.jsonl
+files_projection.jsonl
+state.db
+test_workspace/
+*.bak_*
